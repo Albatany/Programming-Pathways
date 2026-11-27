@@ -16,7 +16,7 @@
 [<img src="https://img.shields.io/badge/Indonesia-red?style=for-the-badge" />](README.md)
 [<img src="https://img.shields.io/badge/English-blue?style=for-the-badge" />](README.en.md)
 
-**[🎮 Play on itch.io](https://acebreaker-cell.itch.io/programming-pathways)**
+**[🎮 Play on itch.io](https://albatany.itch.io/programming-pathways)**
 
 </div>
 
